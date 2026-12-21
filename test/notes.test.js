@@ -12,3 +12,7 @@ test("mentions", () => {
   assert.strictEqual(mention(12), "Assez bien");
   assert.strictEqual(mention(9.99), "Non validé");
 });
+
+test("test volontairement faux (doit bloquer la PR)", () => {
+  assert.strictEqual(moyenne([10, 20]), 20);
+});
