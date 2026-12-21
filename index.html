@@ -11,6 +11,7 @@
     <p>Notes séparées par des virgules :</p> <input id="notes" value="12, 15, 9"> <button
         onclick="calculer()">Calculer</button>
     <p id="resultat"></p>
+    <footer>Application déployée avec GitHub Actions (livraison continue)</footer>
     <script src="src/notes.js"></script>
     <script>     function calculer() { const notes = document.getElementById("notes").value.split(",").map(Number); const moy = moyenne(notes); document.getElementById("resultat").textContent = "Moyenne : " + moy + " / 20 - Mention : " + mention(moy); }   </script>
 </body>
